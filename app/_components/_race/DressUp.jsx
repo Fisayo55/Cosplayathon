@@ -11,6 +11,8 @@ const DressUp = () => {
       <div className="flex justify-center items-center">
         <Image src={hero} alt="hero" className="w-full" />
       </div>
+
+      <CosplayBanner />
     </div>
   );
 };
